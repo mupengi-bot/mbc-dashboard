@@ -1,17 +1,6 @@
 {
-  "collected_at": "2026-11-30T13:56:07.192876+09:00",
+  "collected_at": "2026-12-01T05:36:44.166646+09:00",
   "items": [
-    {
-      "type": "youtube",
-      "id": "guFTthVeYOo",
-      "title": "김희재 '나한테 넘어오시면' 직캠",
-      "url": "https://www.youtube.com/shorts/guFTthVeYOo",
-      "view_count": 10000,
-      "view_delta": 200,
-      "comment_count": 0,
-      "channel": "",
-      "hot": true
-    },
     {
       "type": "youtube",
       "id": "Tm3rT94M3dg",
@@ -42,7 +31,8 @@
       "view_count": 12000,
       "view_delta": 0,
       "comment_count": 0,
-      "channel": ""
+      "channel": "",
+      "hot": true
     },
     {
       "type": "youtube",
@@ -50,6 +40,16 @@
       "title": "Major Cooking Academy Suddenly Closes... Students Left in the Lurch #Shorts (MBC Chungbuk News)",
       "url": "https://www.youtube.com/shorts/P_gH_zLLcRw",
       "view_count": 12000,
+      "view_delta": 0,
+      "comment_count": 0,
+      "channel": ""
+    },
+    {
+      "type": "youtube",
+      "id": "guFTthVeYOo",
+      "title": "김희재 '나한테 넘어오시면' 직캠",
+      "url": "https://www.youtube.com/shorts/guFTthVeYOo",
+      "view_count": 10000,
       "view_delta": 0,
       "comment_count": 0,
       "channel": ""
