@@ -1,6 +1,17 @@
 {
-  "collected_at": "2026-12-01T05:36:44.166646+09:00",
+  "collected_at": "2026-12-01T21:51:37.241040+09:00",
   "items": [
+    {
+      "type": "youtube",
+      "id": "5gez334Iz5w",
+      "title": "'Small Steps' That Make Small Business Owners Smile",
+      "url": "https://www.youtube.com/shorts/5gez334Iz5w",
+      "view_count": 86,
+      "view_delta": 1,
+      "comment_count": 0,
+      "channel": "",
+      "hot": true
+    },
     {
       "type": "youtube",
       "id": "Tm3rT94M3dg",
@@ -31,8 +42,7 @@
       "view_count": 12000,
       "view_delta": 0,
       "comment_count": 0,
-      "channel": "",
-      "hot": true
+      "channel": ""
     },
     {
       "type": "youtube",
@@ -87,19 +97,9 @@
     {
       "type": "youtube",
       "id": "dJZmXRFVGpA",
-      "title": "Drunk driving record with 3 million won fine revealed #Shorts (MBC Chungbuk News)",
+      "title": "음주로 벌금 300만 원 낸 이력 드러나 #Shorts (MBC충북뉴스)",
       "url": "https://www.youtube.com/shorts/dJZmXRFVGpA",
       "view_count": 3000,
-      "view_delta": 0,
-      "comment_count": 0,
-      "channel": ""
-    },
-    {
-      "type": "youtube",
-      "id": "KCEowdv1tI8",
-      "title": "Drunk driving alcohol level was at license revocation threshold #Shorts (MBC Chungbuk News)",
-      "url": "https://www.youtube.com/shorts/KCEowdv1tI8",
-      "view_count": 2600,
       "view_delta": 0,
       "comment_count": 0,
       "channel": ""
