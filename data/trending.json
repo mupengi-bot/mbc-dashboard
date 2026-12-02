@@ -1,16 +1,48 @@
 {
-  "collected_at": "2026-12-01T21:51:37.241040+09:00",
+  "collected_at": "2026-12-02T22:21:03.743435+09:00",
   "items": [
+    {
+      "type": "youtube",
+      "id": "guFTthVeYOo",
+      "title": "김희재 '나한테 넘어오시면' 직캠",
+      "url": "https://www.youtube.com/shorts/guFTthVeYOo",
+      "view_count": 11000,
+      "view_delta": 1000,
+      "comment_count": 0,
+      "channel": "",
+      "hot": true
+    },
+    {
+      "type": "youtube",
+      "id": "1jqXnpScU9Q",
+      "title": "Total Investment of 23.5 Billion Won.. Includes 'Media Facade Tunnel' #Shorts (MBC Chungbuk News)",
+      "url": "https://www.youtube.com/shorts/1jqXnpScU9Q",
+      "view_count": 2300,
+      "view_delta": 100,
+      "comment_count": 0,
+      "channel": "",
+      "hot": true
+    },
+    {
+      "type": "youtube",
+      "id": "ANR74SR_n2Q",
+      "title": "'A Small Step' to Make Small Business Owners Smile",
+      "url": "https://www.youtube.com/shorts/ANR74SR_n2Q",
+      "view_count": 981,
+      "view_delta": 1,
+      "comment_count": 0,
+      "channel": "",
+      "hot": true
+    },
     {
       "type": "youtube",
       "id": "5gez334Iz5w",
       "title": "'Small Steps' That Make Small Business Owners Smile",
       "url": "https://www.youtube.com/shorts/5gez334Iz5w",
-      "view_count": 86,
+      "view_count": 87,
       "view_delta": 1,
       "comment_count": 0,
-      "channel": "",
-      "hot": true
+      "channel": ""
     },
     {
       "type": "youtube",
@@ -20,8 +52,7 @@
       "view_count": 63000,
       "view_delta": 0,
       "comment_count": 0,
-      "channel": "",
-      "hot": true
+      "channel": ""
     },
     {
       "type": "youtube",
@@ -31,8 +62,7 @@
       "view_count": 32000,
       "view_delta": 0,
       "comment_count": 0,
-      "channel": "",
-      "hot": true
+      "channel": ""
     },
     {
       "type": "youtube",
@@ -56,16 +86,6 @@
     },
     {
       "type": "youtube",
-      "id": "guFTthVeYOo",
-      "title": "김희재 '나한테 넘어오시면' 직캠",
-      "url": "https://www.youtube.com/shorts/guFTthVeYOo",
-      "view_count": 10000,
-      "view_delta": 0,
-      "comment_count": 0,
-      "channel": ""
-    },
-    {
-      "type": "youtube",
       "id": "z82j4F9Ruyg",
       "title": "\"No abusive language or power abuse... meant to praise attitude, not appearance\" #Shorts (MBC Chu...",
       "url": "https://www.youtube.com/shorts/z82j4F9Ruyg",
@@ -80,26 +100,6 @@
       "title": "Bribing bank employees to track down gambling accounts #Shorts (MBC Chungbuk News)",
       "url": "https://www.youtube.com/shorts/Arm8-VsX_pU",
       "view_count": 4100,
-      "view_delta": 0,
-      "comment_count": 0,
-      "channel": ""
-    },
-    {
-      "type": "youtube",
-      "id": "NsrBDOZ6g6c",
-      "title": "51km Two-Day March from Chungju to Eumseong and Jeungpyeong to the Provincial Office #Shorts (MBC...",
-      "url": "https://www.youtube.com/shorts/NsrBDOZ6g6c",
-      "view_count": 3300,
-      "view_delta": 0,
-      "comment_count": 0,
-      "channel": ""
-    },
-    {
-      "type": "youtube",
-      "id": "dJZmXRFVGpA",
-      "title": "음주로 벌금 300만 원 낸 이력 드러나 #Shorts (MBC충북뉴스)",
-      "url": "https://www.youtube.com/shorts/dJZmXRFVGpA",
-      "view_count": 3000,
       "view_delta": 0,
       "comment_count": 0,
       "channel": ""
