@@ -1,17 +1,6 @@
 {
-  "collected_at": "2026-12-04T02:36:57.482092+09:00",
+  "collected_at": "2026-12-04T19:01:43.472858+09:00",
   "items": [
-    {
-      "type": "youtube",
-      "id": "Arm8-VsX_pU",
-      "title": "Bribing bank employees to track down gambling accounts #Shorts (MBC Chungbuk News)",
-      "url": "https://www.youtube.com/shorts/Arm8-VsX_pU",
-      "view_count": 4200,
-      "view_delta": 100,
-      "comment_count": 0,
-      "channel": "",
-      "hot": true
-    },
     {
       "type": "youtube",
       "id": "Tm3rT94M3dg",
@@ -42,7 +31,8 @@
       "view_count": 12000,
       "view_delta": 0,
       "comment_count": 0,
-      "channel": ""
+      "channel": "",
+      "hot": true
     },
     {
       "type": "youtube",
@@ -70,6 +60,16 @@
       "title": "\"No abusive language or power abuse... meant to praise attitude, not appearance\" #Shorts (MBC Chu...",
       "url": "https://www.youtube.com/shorts/z82j4F9Ruyg",
       "view_count": 6300,
+      "view_delta": 0,
+      "comment_count": 0,
+      "channel": ""
+    },
+    {
+      "type": "youtube",
+      "id": "Arm8-VsX_pU",
+      "title": "Bribing bank employees to track down gambling accounts #Shorts (MBC Chungbuk News)",
+      "url": "https://www.youtube.com/shorts/Arm8-VsX_pU",
+      "view_count": 4200,
       "view_delta": 0,
       "comment_count": 0,
       "channel": ""
